@@ -1136,7 +1136,9 @@ async function importH01(event){
 }
 initH01();
 loadVerifiedCurriculum();
-nav('home');
+const entryTask=new URLSearchParams(location.search).get('task');
+nav(entryTask==='assistant'?'create':entryTask==='library'?'library':'home');
+if(entryTask==='assistant')showAssistant();
 </script>
 
 <script type="module">
