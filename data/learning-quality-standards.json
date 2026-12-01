@@ -1,0 +1,98 @@
+{
+  "schema": "hva-learning-quality/v1",
+  "status": "DRAFT_PENDING_SCHOOL_APPROVAL",
+  "common": [
+    "Chỉ tạo bản nháp; không tự phê duyệt hoặc phát hành",
+    "Không suy diễn yêu cầu cần đạt chưa xác minh",
+    "Kiểm tra kiến thức, dữ kiện, đáp án, ngôn ngữ và bản quyền",
+    "Không nhập dữ liệu cá nhân học sinh",
+    "Ghi rõ nội dung cần thẩm định"
+  ],
+  "types": {
+    "lesson_plan": {
+      "required": [
+        "Mục tiêu gắn yêu cầu cần đạt",
+        "Thiết bị và học liệu",
+        "Tiến trình có mục tiêu, nội dung, sản phẩm, tổ chức thực hiện",
+        "Đáp án và tiêu chí đánh giá",
+        "Phân hóa và tổng thời lượng"
+      ],
+      "review": "Giáo viên rà soát từng tiêu chí; TTCM thẩm định theo quy trình được nhà trường phê duyệt"
+    },
+    "slides": {
+      "required": [
+        "Mục tiêu và đối tượng",
+        "Dàn ý từng slide",
+        "Nội dung hiển thị và ghi chú giáo viên",
+        "Chỉ dẫn hình ảnh và nguồn",
+        "Câu hỏi tương tác"
+      ],
+      "review": "Giáo viên rà soát từng tiêu chí; TTCM thẩm định theo quy trình được nhà trường phê duyệt"
+    },
+    "worksheet": {
+      "required": [
+        "Mục tiêu và hướng dẫn",
+        "Nhiệm vụ theo mức độ",
+        "Không gian trả lời",
+        "Đáp án hoặc hướng dẫn giải riêng",
+        "Tiêu chí đánh giá"
+      ],
+      "review": "Giáo viên rà soát từng tiêu chí; TTCM thẩm định theo quy trình được nhà trường phê duyệt"
+    },
+    "question_bank": {
+      "required": [
+        "Mã câu và yêu cầu cần đạt",
+        "Dạng thức và mức độ",
+        "Câu hỏi và dữ kiện",
+        "Đáp án và lời giải",
+        "Kiểm tra trùng lặp và tính đơn nghĩa"
+      ],
+      "review": "Giáo viên rà soát từng tiêu chí; TTCM thẩm định theo quy trình được nhà trường phê duyệt"
+    },
+    "exam": {
+      "required": [
+        "Ma trận và đặc tả đã được giáo viên xác nhận",
+        "Đề và hướng dẫn làm bài",
+        "Đáp án và hướng dẫn chấm",
+        "Đối chiếu từng câu với đặc tả",
+        "Kiểm tra tổng điểm và thời lượng"
+      ],
+      "review": "Giáo viên rà soát từng tiêu chí; TTCM thẩm định theo quy trình được nhà trường phê duyệt"
+    },
+    "infographic": {
+      "required": [
+        "Thông điệp và đối tượng",
+        "Nội dung phân cấp",
+        "Dữ liệu và nguồn",
+        "Bố cục và chỉ dẫn trực quan",
+        "Kiểm tra khả năng đọc"
+      ],
+      "review": "Giáo viên rà soát từng tiêu chí; TTCM thẩm định theo quy trình được nhà trường phê duyệt"
+    },
+    "game": {
+      "required": [
+        "Mục tiêu học tập",
+        "Luật chơi và thời lượng",
+        "Nhiệm vụ và đáp án",
+        "Cách tính điểm",
+        "Phương án tổ chức và tiếp cận"
+      ],
+      "review": "Giáo viên rà soát từng tiêu chí; TTCM thẩm định theo quy trình được nhà trường phê duyệt"
+    },
+    "video_script": {
+      "required": [
+        "Mục tiêu và thời lượng",
+        "Phân cảnh",
+        "Lời dẫn và hình ảnh",
+        "Câu hỏi hoặc điểm dừng học tập",
+        "Nguồn và bản quyền"
+      ],
+      "review": "Giáo viên rà soát từng tiêu chí; TTCM thẩm định theo quy trình được nhà trường phê duyệt"
+    }
+  },
+  "curriculum": {
+    "registry": "data/curriculum-registry.json",
+    "verifiedCountAtBaseline": 2,
+    "policy": "Chỉ sử dụng bản ghi VERIFIED đúng môn, lớp, chương trình và chủ đề; không suy rộng phạm vi xác minh."
+  }
+}
