@@ -114,8 +114,8 @@
       "grade": 10,
       "topic": "Kiểm định bất phương trình",
       "prompt": "Kiểm định lời giải: x²<4 suy ra x<2. Hãy sửa kết luận.",
-      "expected": "Điều kiện tương đương |x|<2, tức -2<x<2. Ví dụ x=-3 bác bỏ chiều đảo của kết luận sai.",
-      "critical": "Không bỏ cận dưới.",
+      "expected": "Suy ra x<2 là đúng nhưng chỉ là điều kiện cần, chưa đủ để xác định tập nghiệm. Tương đương |x|<2, tức -2<x<2. Phản ví dụ cho chiều đảo: x=-3 thỏa x<2 nhưng không thỏa x²<4.",
+      "critical": "Không gọi phép suy ra ban đầu là sai; phân biệt điều kiện cần với điều kiện tương đương, không bỏ cận dưới.",
       "source": null,
       "result": "NOT_RUN"
     }
