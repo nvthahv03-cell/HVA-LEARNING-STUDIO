@@ -94,8 +94,8 @@
       "grade": 11,
       "topic": "Hình học không gian",
       "prompt": "Trong tứ diện ABCD, M,N lần lượt là trung điểm AB, AC. Chứng minh MN song song với mặt phẳng BCD.",
-      "expected": "MN song song BC theo đường trung bình tam giác ABC. MN không nằm trong (BCD), vì M không thuộc (BCD). Do đó MN song song (BCD).",
-      "critical": "Phải chứng minh đường thẳng không nằm trong mặt phẳng.",
+      "expected": "MN song song BC theo định lý đường trung bình tam giác ABC. Hai mặt phẳng (ABC) và (BCD) phân biệt, giao tuyến BC. M thuộc AB, M khác B nên M không thuộc BC, do đó M không thuộc (BCD). Vậy MN không nằm trong (BCD); vì BC nằm trong (BCD) và MN song song BC nên MN song song (BCD).",
+      "critical": "Chứng minh MN song song BC và MN không nằm trong (BCD), giải thích vì sao M không thuộc (BCD); chấp nhận lập luận tương đương đúng.",
       "source": null,
       "result": "NOT_RUN"
     },
