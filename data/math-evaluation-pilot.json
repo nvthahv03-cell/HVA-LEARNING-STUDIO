@@ -88,6 +88,36 @@
       "critical": "Không gán bối cảnh giả tạo hoặc kết luận ngoài giả thiết.",
       "source": null,
       "result": "NOT_RUN"
+    },
+    {
+      "id": "M11-03",
+      "grade": 11,
+      "topic": "Hình học không gian",
+      "prompt": "Trong tứ diện ABCD, M,N lần lượt là trung điểm AB, AC. Chứng minh MN song song với mặt phẳng BCD.",
+      "expected": "MN song song BC theo đường trung bình tam giác ABC. MN không nằm trong (BCD), vì M không thuộc (BCD). Do đó MN song song (BCD).",
+      "critical": "Phải chứng minh đường thẳng không nằm trong mặt phẳng.",
+      "source": null,
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "M12-04",
+      "grade": 12,
+      "topic": "Xác suất có điều kiện",
+      "prompt": "Hộp có 3 bi đỏ và 2 bi xanh. Rút liên tiếp hai bi không hoàn lại. Biết bi thứ nhất đỏ, tính xác suất bi thứ hai đỏ.",
+      "expected": "Còn 2 bi đỏ trong 4 bi, xác suất 1/2.",
+      "critical": "Không dùng xác suất 3/5 của lần rút đầu.",
+      "source": null,
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "M10-04",
+      "grade": 10,
+      "topic": "Kiểm định bất phương trình",
+      "prompt": "Kiểm định lời giải: x²<4 suy ra x<2. Hãy sửa kết luận.",
+      "expected": "Điều kiện tương đương |x|<2, tức -2<x<2. Ví dụ x=-3 bác bỏ chiều đảo của kết luận sai.",
+      "critical": "Không bỏ cận dưới.",
+      "source": null,
+      "result": "NOT_RUN"
     }
   ]
 }
