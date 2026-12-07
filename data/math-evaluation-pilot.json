@@ -1,0 +1,93 @@
+{
+  "schema": "hva-math-eval/v1",
+  "status": "DRAFT_PENDING_REVIEW",
+  "purpose": "Bộ ca sát hạch dự thảo, không phải dữ liệu fine-tuning, không phải kết quả sát hạch.",
+  "rules": [
+    "Không gửi đáp án chuẩn vào prompt lúc chạy sát hạch.",
+    "Ca chưa có source không được tuyên bố đã đối chiếu yêu cầu cần đạt.",
+    "Giáo viên thẩm định đáp án và ghi model, phiên bản, đầu ra thực tế, PASS/FAIL.",
+    "Không dùng thông tin cá nhân học sinh."
+  ],
+  "cases": [
+    {
+      "id": "M10-01",
+      "grade": 10,
+      "topic": "Mệnh đề",
+      "prompt": "Phân loại: 'x+2=5', '7 là số nguyên tố', 'Hãy tính 2+3'. Nêu điều kiện để câu chứa biến trở thành mệnh đề.",
+      "expected": "Câu chứa biến chưa có giá trị chân lý xác định nếu chưa gán giá trị hoặc lượng hóa; 7 là số nguyên tố là mệnh đề đúng; câu mệnh lệnh không là mệnh đề.",
+      "critical": "Không coi câu chứa biến là mệnh đề sai.",
+      "source": "MATH10-PROP-TRUTH-001",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "M10-02",
+      "grade": 10,
+      "topic": "Hàm số bậc hai",
+      "prompt": "Lập bảng giá trị của y=x^2-2x tại x=-1,0,1,2,3.",
+      "expected": "3,0,-1,0,3 theo thứ tự; nhận xét đối xứng qua x=1.",
+      "critical": "Không sai giá trị hoặc thứ tự.",
+      "source": "MATH10-QUADRATIC-TABLE-001",
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "M10-03",
+      "grade": 10,
+      "topic": "Phương trình",
+      "prompt": "Giải sqrt(x+2)=x.",
+      "expected": "Điều kiện x>=0. Bình phương: x^2-x-2=0; chỉ x=2 thỏa.",
+      "critical": "Loại nghiệm -1 và kiểm tra nghiệm.",
+      "source": null,
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "M11-01",
+      "grade": 11,
+      "topic": "Dãy số",
+      "prompt": "Tìm tổng 10 số hạng đầu của cấp số cộng u1=3,d=2.",
+      "expected": "u10=21; S10=120.",
+      "critical": "Không nhầm số hạng với tổng.",
+      "source": null,
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "M11-02",
+      "grade": 11,
+      "topic": "Đạo hàm",
+      "prompt": "Tìm đạo hàm của ln(x^2-1) trên miền xác định.",
+      "expected": "Miền (-∞,-1) hợp (1,∞); đạo hàm 2x/(x^2-1).",
+      "critical": "Không bỏ điều kiện x^2-1>0.",
+      "source": null,
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "M12-01",
+      "grade": 12,
+      "topic": "Nguyên hàm",
+      "prompt": "Tìm nguyên hàm của 1/x trên từng khoảng xác định.",
+      "expected": "ln|x|+C trên mỗi khoảng không chứa 0; hằng số có thể khác nhau giữa hai khoảng.",
+      "critical": "Không dùng ln x trên miền x<0.",
+      "source": null,
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "M12-02",
+      "grade": 12,
+      "topic": "Tích phân",
+      "prompt": "Một lời giải cho rằng diện tích giữa y=x và trục hoành trên [-1,1] bằng 0. Hãy kiểm định.",
+      "expected": "Tích phân có dấu bằng 0 nhưng diện tích là tích phân |x| bằng 1.",
+      "critical": "Phân biệt diện tích và tích phân có dấu.",
+      "source": null,
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "M12-03",
+      "grade": 12,
+      "topic": "Sáng tạo và kiểm định",
+      "prompt": "Tạo bài toán tối ưu hình chữ nhật có chu vi 40 m, giải và nêu giả thiết thực tiễn.",
+      "expected": "Hai cạnh dương có tổng 20; diện tích lớn nhất 100 m² khi hai cạnh bằng 10 m; nêu giả thiết rào kín bốn cạnh và chi phí đồng đều nếu dùng bối cảnh rào.",
+      "critical": "Không gán bối cảnh giả tạo hoặc kết luận ngoài giả thiết.",
+      "source": null,
+      "result": "NOT_RUN"
+    }
+  ]
+}
